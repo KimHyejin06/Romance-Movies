@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="us">
+<head>
+    <title>GoodBarber - Login</title>
+    <meta http-equiv="Content-Type" content="text/html; Charset=UTF-8"/>
+
+    <link rel="stylesheet" type="text/css" href="https://back.ww-cdn.com/assets/css/gb_backoffice_v4/custom-bootstrap.min.css?v=1759927377">
+<link rel="stylesheet" type="text/css" href="/apiv3/icons/svg/custom.css?v=1762015889" id="css-svg-custom">
+<link rel="stylesheet" type="text/css" href="/apiv3/fonts/custom.css?v=1762024004" id="css-custom-fonts">
+<link rel="stylesheet" type="text/css" href="https://back.ww-cdn.com/assets/css/gb_backoffice_v4/mobile.min.css?v=1749729828">
+<link rel="stylesheet" type="text/css" href="https://back.ww-cdn.com/assets/css/gb_backoffice_v4/login.min.css?v=1731504821">
+<style type="text/css">
+            .devgoodip { display:none !important; }</style>
+<link rel="icon" href="/assets/favicon.ico?v=1731504821" type="image/x-icon" />
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if IE]>
+    <link rel="stylesheet" type="text/css" href="https://back.ww-cdn.com/assets/css/gb_backoffice_v3/all-ie-only.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <script src="/ assets/js/html5shiv.js"></script>
+    <script src = "https://back.ww-cdn.com/assets/js/respond.min.js" ></script>
+    <![endif]-->
+
+<!--    -->
+        <!-- Google Tag Manager -->
+            <script>
+            window.dataLayer = window.dataLayer || [];
+            dataLayer.push({"displayVersion":"n","projectId":4358068,"projectVersion":4,"productLine":"classic","projectPlan":"GBPLAN_CLASSIC_PREMIUM_Y","subscriptionFrequency":"yearly","projectStatus":"trial","projectHierarchy":"standalone","appLanguage":"de","projectOriginalSource":"(direct)","projectOriginalMedium":"(none)","projectOriginalGclid":"","wizardVersion":"NC","backendVersion":"NC","codePays":"de","nvPays":"A","userStatus":"visitor"});
+            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+                    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+                    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+                })(window,document,'script','dataLayer','GTM-5M43XL6');
+            </script>
+        <!-- End Google Tag Manager --> 
+
+    <script type="text/javascript" src="https://back.ww-cdn.com/assets/build/js/jquery-main.min.js?v=1731504821"></script>
+<script type="text/javascript" src="https://back.ww-cdn.com/assets/build/js/header_v4-main.min.js?v=1743087474"></script>
+<script type="text/javascript">var googleFontsDisabled = true;
+var googleFontEarlyAccess = [];
+googleFontEarlyAccess['Hannari'] = 'https://fonts.googleapis.com/earlyaccess/hannari.css';
+googleFontEarlyAccess['Kokoro'] = 'https://fonts.googleapis.com/earlyaccess/kokoro.css';
+googleFontEarlyAccess['Nico Moji'] = 'https://fonts.googleapis.com/earlyaccess/nicomoji.css';
+googleFontEarlyAccess['Nikukyu'] = 'https://fonts.googleapis.com/earlyaccess/nikukyu.css';
+googleFontEarlyAccess['Mplus 1p'] = 'https://fonts.googleapis.com/earlyaccess/mplus1p.css';
+googleFontEarlyAccess['Noto Sans Japanese'] = 'https://fonts.googleapis.com/earlyaccess/notosansjapanese.css';
+googleFontEarlyAccess['Noto Sans JP'] = 'https://fonts.googleapis.com/earlyaccess/notosansjp.css';
+googleFontEarlyAccess['Rounded Mplus 1c'] = 'https://fonts.googleapis.com/earlyaccess/roundedmplus1c.css';
+googleFontEarlyAccess['Sawarabi Gothic'] = 'https://fonts.googleapis.com/earlyaccess/sawarabigothic.css';
+googleFontEarlyAccess['Sawarabi Mincho'] = 'https://fonts.googleapis.com/earlyaccess/sawarabimincho.css';
+CODE_EDITOR_DARK_MODE_JS_URL= 'assets/build/js/codemirror-main.min.js?v=1737368807';
+CODE_EDITOR_DARK_MODE_CSS_URL= 'assets/css/gb_backoffice_v4/pages/codemirror.min.css?v=1731504821';
+CODE_EDITOR_DARK_MODE_SAVE_URL= '/manage/design/saveCodeEditorDarkMode/';
+CODE_EDITOR_DARK_MODE_SWITCH_LABEL= 'Theme:';
+CODE_EDITOR_DARK_MODE_ENABLED= '';
+GB_BANNER_MESSAGE_LOST_CONNECTION= 'You are offline';
+FONTS_SELECTOR_HISTORY_TITLE= 'History';
+MOBILE_ICON_TOOLTIP= 'Mobile only';
+IPAD_ICON_TOOLTIP= 'iPad only';
+DESKTOP_ICON_TOOLTIP= 'Desktop only';
+IPAD_AND_DESKTOP_ICON_TOOLTIP= 'iPad & desktop only';
+IPAD_AND_MOBILE_ICON_TOOLTIP= 'iPad & mobile only';
+MOBILE_AND_DESKTOP_ICON_TOOLTIP= 'Mobile & desktop only';
+ OK_STATIC_LABEL_BUTTON = 'OK';
+</script>
+
+            <script type="text/javascript">
+            var CSRFToken = ['WmRlektVelpVbzdoZnZpVUkyQnE3dz09', 'MlBrcytiME5GWVp5bmtkN3hiQmZ4Zz09'];
+            $.ajaxSetup({data: {'WmRlektVelpVbzdoZnZpVUkyQnE3dz09': 'MlBrcytiME5GWVp5bmtkN3hiQmZ4Zz09'}});
+            $(document).on('submit', 'form', function () {
+                if (!$(this).attr('method') || $(this).attr('method').toLowerCase() != 'get') {
+                    $(this).append('<input type="hidden" name="' + CSRFToken[0] + '" value="' + CSRFToken[1] + '" />');
+                } else {
+                    window.location = this.action;
+                    return false;
+                }
+            });
+        </script>
+    
+    <script type="text/javascript">
+        $(function () {
+            if ($.browser.safari) {
+                $('link').each(function () {
+                    href = $(this).attr('href');
+                    if (href && href.match(/assets\/css\/fonts(\.min)?\.css/)) {
+                        $("<link/>", {
+                            rel: "stylesheet",
+                            type: "text/css",
+                            href: $(this).attr('href').replace(/^(.*)(\/assets\/)(.*)$/, '$2$3')
+                        }).appendTo("head");
+                    }
+                });
+            }
+        });
+
+        var isAdBlockActive = true;
+    </script>
+
+                                                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+</head>
+<body         class="classic v4 login-bg">
+
+<!-- Google Tag Manager (noscript) -->
+                <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5M43XL6" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+                <!-- End Google Tag Manager (noscript) -->
+<div id="btn-loading" class="wrapper"></div>
+<div class="index" id="log-box">
+				<p><img src="https://back.ww-cdn.com/assets/img/gb_portal_creation/logo-gb-full.svg" alt="" /></p>
+		<br/><br/>
+		<form action="/manage/preview/blog/c/0/i/92251390/romance"
+      id="form-index"  role="form"
+      method="post">
+        <input type="hidden" name="identification" value="true"/>
+    <div class="form-group label-floating">
+        <label for="login" class="control-label">Account ID</label>
+        <input type="email" id="login" name="login" class="form-control" placeholder="">    </div>
+    <div class="form-group label-floating">
+        <label for="password" class="control-label">Passwort</label>
+        <input type="password" id="password" name="password" class="form-control" placeholder="">    </div>
+    <div class="btn-container">
+        <button type="submit"
+                class="btn btn-primary btn-lg logbox-action-btn">Login</button>
+        <p class="action-link">
+            <a href="#">Passwort vergessen?</a>
+        </p>
+    </div>
+</form>
+<form action="/manage/preview/blog/c/0/i/92251390/romance"
+      id="form-sendpass"  class="hidden"      role="form" method="post">
+        <input type="hidden" name="send_pass" value="true"/>
+    <div class="text-justify">
+        <b> Sie können sich nicht anmelden? Passwort vergessen? </b> Geben Sie Ihren Login oder Ihre E-Mailadresse ein und wir senden Ihnen Anweisungen zu, wie Sie Ihr Passwort erneuern können.        <br/><br/>
+        Wenn Sie diese E-Mail nicht innerhalb einiger Minuten erhalten, sehen Sie bitte im <b> Spam Ordner </b> nach.    </div>
+    <br/>
+    <div class="form-group label-floating">
+        <label for="email" class="control-label">Email</label>
+        <input type="text" id="email" name="email" value="" class="form-control" placeholder="">    </div>
+    <div class="btn-container">
+        <button type="submit"
+                class="btn btn-primary btn-lg logbox-action-btn">senden</button>
+        <p class="action-link">
+            <a href="#">Zurück zur Identifizierungsseite</a>
+        </p>
+    </div>
+</form>
+
+<script type="text/javascript">
+    $('form a').click(function () {
+        $(this).closest('form').addClass('hidden');
+        if ($(this).closest('form').attr('id') == "form-sendpass") $(this).closest('form').prev().removeClass('hidden');
+        else $(this).closest('form').next().removeClass('hidden');
+    });
+
+    $(function () {
+        $('form').each(function () {
+            $(this).attr('action', $(this).attr('action') + $.getHash());
+        })
+    });
+</script>
+</div><script type="text/javascript" src="https://back.ww-cdn.com/assets/build/js/footer-main.min.js?v=1742307463"></script>
+<script async  type="text/javascript" src="https://back.ww-cdn.com/assets/js/gb_portal_creation/gb-material.min.js?v=1731504823"></script>
+
+<div id="overlay-block"></div>
+
+<div id="fixed-banner-message" class="fixed-banner-message hide-banner" ></div>
+
+
+<script type="text/javascript">
+    var RED_ALERT_URL = '/manage/alert/?type=popover_alert';
+</script>
+<i class="gbbackoffice-v3-icon icon-loading1" style="position:fixed; visibility:hidden"></i>
+</body>
+</html>
